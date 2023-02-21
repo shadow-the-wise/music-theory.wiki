@@ -3,6 +3,7 @@
 Dissonance is the term used to describe musical sounds that build tension. In Western music, dissonant chords involve dissonant intervals. Dissonant intervals include the major and minor second, the major and minor seventh, as well as tritones (any interval of three adjacent whole tones) and certain augmented or diminished intervals. Dissonant sounds demand resolution by a consonant interval.
 
 While consonance and dissonance exist only between sounds and therefore necessarily describe intervals or chords , such as the perfect intervals, which are often viewed as consonant (e.g., the unison and octave), Occidental music theory often considers that, in a dissonant chord, one of the tones alone is in itself deemed to be the dissonance: it is this tone in particular that needs "resolution" through a specific voice leading procedure.
+
  For example, in the key of C Major, if F is produced as part of the dominant seventh chord (G7, which consists of the pitches G, B, D and F), it is deemed to be "dissonant" and it normally resolves to E during a cadence, with the G7 chord changing to a C Major chord.
 
 ## Why Do Composers Use Dissonance?
