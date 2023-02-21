@@ -16,3 +16,27 @@ Consonance and dissonance are converse terms and can only be defined in relation
 
 Dissonance: In music theory, composers use the term “dissonance” to explain why certain melodic intervals feel unresolved. While dissonant chords are often associated with unpleasantness, they’ve been used throughout music history to create masterworks. For example, the Austrian composer Arnold Schoenberg helped develop what's known as "atonal music." While tonal music relies upon the relationship between consonance and dissonance, atonal music relies so heavily on dissonance that it lacks any tonal center. This lack of tonality earned Schoenberg both his status as a genius and a great deal of criticism.
 Consonance: In Western culture, consonant chords are often associated with pleasantness because the melodic intervals feel resolved. Some musical styles, such jazz and classical music, alternate between consonance and dissonance to give the music shape and direction.
+
+## Consonances may include:
+
+#### Perfect consonances:
+- unisons and octaves
+- perfect fourths and perfect fifths
+
+#### Imperfect consonances:
+
+- major seconds and minor sevenths
+- major thirds and minor sixths
+- minor thirds and major sixths
+
+A stable tone combination is a consonance; consonances are points of arrival, rest, and resolution.
+
+## Dissonances may include:
+
+#### Perfect dissonances:
+- tritones
+- minor seconds and major sevenths
+
+An unstable tone combination is a dissonance; its tension demands an onward motion to a stable chord. Thus dissonant chords are "active"; traditionally they have been considered harsh and have expressed pain, grief, and conflict.
+
+Ernst Krenek's classification, from Studies in Counterpoint (1940), of a triad's overall consonance or dissonance through the consonance or dissonance of the three intervals contained within.
