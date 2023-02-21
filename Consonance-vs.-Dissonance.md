@@ -38,5 +38,3 @@ A stable tone combination is a consonance; consonances are points of arrival, re
 - minor seconds and major sevenths
 
 An unstable tone combination is a dissonance; its tension demands an onward motion to a stable chord. Thus dissonant chords are "active"; traditionally they have been considered harsh and have expressed pain, grief, and conflict.
-
-Ernst Krenek's classification, from Studies in Counterpoint (1940), of a triad's overall consonance or dissonance through the consonance or dissonance of the three intervals contained within.
